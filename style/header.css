@@ -4,7 +4,6 @@ header {
     align-items: center;
     gap: 16px;
     text-align: center;
-    margin-top: 40px;
     width: 70%;
     margin-inline: auto;
 }
@@ -26,13 +25,14 @@ header div p {
     font-family: var(--font-inconsolata);
     font-size: var(--subtitle);
     color: var(--gray-300);
+    margin-bottom: 10px;
 }
 
 header>p {
     font-family: var(--font-maven);
-    font-size: var(--text-md);
-    color: var(--gray-200);
-    margin-top: 8px;
+    font-size: var(--text-sm);
+    color: var(--gray-300);
+    width: 60%;
 }
 
 .nameRed {
@@ -59,10 +59,19 @@ header>p {
 
 .paragrafoCard {
     font-family: var(--font-maven);
+    color: var(--gray-200);
+    margin: 0;
 }
 
 .groupClass {
     display: flex;
     gap: 16px;
-    margin-top: 80px;
+    margin: 80px 0 81px 0;
+}
+
+.seta {
+    margin-top: 81px;
+    width: 32px;
+    height: 32px;
+    margin: 0;
 }

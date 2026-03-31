@@ -1,0 +1,41 @@
+.projectSections {
+    display: flex;
+    width: auto;
+    height: auto;
+    margin-top: 80px;
+}
+
+.cardsTheProjects{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px
+}
+
+.cardsIndividual {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    width: 330px;
+    background-color: var(--gray-400);
+    border-radius: 12px;
+    gap: 10px
+}
+
+.imgCards {
+    border-radius: 8px;
+    height: 156px;
+    width: 306px;
+    margin-bottom: 5px;
+}
+
+.titleCards {
+    font-size: var(--title-sm);
+    color: var(--gray-100);
+}
+
+.cardsIndividual>p {
+    color: var(--gray-200);
+    font-size: var(--text-sm);
+    font-family: var(--font-maven);
+    margin-bottom: 5px;
+}
