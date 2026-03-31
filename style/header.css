@@ -1,0 +1,68 @@
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+    margin-top: 40px;
+    width: 70%;
+    margin-inline: auto;
+}
+
+header img {
+    width: 96px;
+    height: 96px;
+    margin-bottom: 56px;
+}
+
+h1 {
+    font-family: var(--font-asap);
+    font-size: var(--title-lg);
+    font-weight: var(--weight-bold);
+    color: var(--gray-100);
+}
+
+header div p {
+    font-family: var(--font-inconsolata);
+    font-size: var(--subtitle);
+    color: var(--gray-300);
+}
+
+header>p {
+    font-family: var(--font-maven);
+    font-size: var(--text-md);
+    color: var(--gray-200);
+    margin-top: 8px;
+}
+
+.nameRed {
+    color: var(--red);
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--gray-400);
+    border-radius: 100px;
+    padding: 8px 16px;
+    width: auto;
+    height: 40px;
+    gap: 5px;
+}
+
+.iconHeader {
+    margin: 0;
+    width: 19.5px;
+    height: 19.5px;
+}
+
+.paragrafoCard {
+    font-family: var(--font-maven);
+}
+
+.groupClass {
+    display: flex;
+    gap: 16px;
+    margin-top: 80px;
+}
