@@ -8,6 +8,12 @@ header {
     margin-inline: auto;
 }
 
+
+@keyframes deslizar {
+  from { transform: translateY(0); }
+  to { transform: translateY(50px); }
+}
+
 header img {
     width: 96px;
     height: 96px;
@@ -72,6 +78,7 @@ header>p {
 }
 
 .seta {
+    animation: deslizar 1s ease-in-out infinite alternate;
     margin-top: 81px;
     width: 32px;
     height: 32px;
