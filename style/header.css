@@ -37,6 +37,8 @@ header>p {
 
 .nameRed {
     color: var(--red);
+    font-family: var(--font-inconsolata);
+    font-size: var(--subtitle);
 }
 
 .icons {

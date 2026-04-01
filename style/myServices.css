@@ -1,0 +1,44 @@
+#myServices {
+    width: 100%;
+    height: auto;
+    background-color: var(--gray-600);
+}
+
+.group {
+    margin: 88px 120px 120px 120px;
+}
+
+h4 {
+    color: var(--gray-100);
+    font-size: var(--title-sm);
+}
+
+.cardMyServices {
+    & img {
+        height: 33px;
+        width: 36px;
+        margin-bottom: 20px;
+    }
+
+    & p {
+        font-family: var(--font-maven);
+        font-size: var(--text-sm);
+        color: var(--gray-200);
+        margin-top: 8px;
+    }
+}
+
+.cardMyServices {
+    margin-top: 56px;
+    border: 2px solid var(--gray-500);
+    padding: 20px;
+    border-radius: 12px;
+    height: 155px;
+    width: 280px;
+}
+
+.cardOrganization {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
